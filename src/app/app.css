@@ -1,0 +1,27 @@
+:host {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    'logo header'
+    'nav main';
+  min-height: 100vh;
+}
+
+header {
+  grid-area: header;
+
+}
+nav {
+  grid-area: nav;
+}
+main {
+  grid-area: main;
+  padding: var(--size-2);
+}
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-2);
+  padding: var(--size-2);
+}

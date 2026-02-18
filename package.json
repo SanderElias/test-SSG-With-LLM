@@ -20,8 +20,15 @@
       }
     ]
   },
+  "engines": {
+    "npm": "This project switched to PNPM",
+    "yarn": "This project is switched to PNPM",
+    "pnpm": "^10.24.0",
+    "node": ">24.7.0"
+  },
+  "type": "module",
   "private": true,
-  "packageManager": "npm@11.6.2",
+  "packageManager": "pnpm@10.24.0",
   "dependencies": {
     "@angular/common": "^21.1.0",
     "@angular/compiler": "^21.1.0",
@@ -29,6 +36,7 @@
     "@angular/forms": "^21.1.0",
     "@angular/platform-browser": "^21.1.0",
     "@angular/router": "^21.1.0",
+    "open-props": "1.7.23",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },

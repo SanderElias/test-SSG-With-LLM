@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 
 @Component({
   selector: 'app-sub2',
@@ -7,5 +7,7 @@ import { Component } from '@angular/core';
   styleUrl: './sub2.css',
 })
 export class Sub2 {
+  id = input('');
+  text = computed(() => `Sub2 with id: ${this.id()}`);
 
 }

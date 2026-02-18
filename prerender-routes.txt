@@ -1,0 +1,6 @@
+/
+/home
+/sub1
+/sub2
+/sub2/1
+/sub2/2
